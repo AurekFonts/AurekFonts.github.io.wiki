@@ -3,7 +3,7 @@
 Aurebesh Fonts and Other Resources
 
 # Search Fonts by Script/Alphabet
-Canon:
+## Canon:
 - [Aurebesh Fonts]()
   - [Domabesh Fonts]()
   - [Dishabesh Fonts]()
@@ -18,7 +18,7 @@ Canon:
 - [Old-Tongue Fonts]()
 - [Trade Federation Fonts]()
 - [Fonts for Unknown-Scripts (Canon)]()
-Legends:
+## Legends:
 - [Common Sith Fonts]()
 - [Ewokese Fonts]()
 - [Nal-Huttese (old) Fonts]()
