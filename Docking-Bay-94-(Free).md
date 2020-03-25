@@ -1,6 +1,6 @@
 [Aurebesh]() font created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
 
-A display font based on Tattooine's Docking Bay signage.
+A display font based on Mos Eisley's Docking Bay signage.
 
 _This font is free for everyone forever. You may use it for any personal or commercial purpose you wish._
 
