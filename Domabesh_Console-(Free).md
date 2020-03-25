@@ -1,6 +1,6 @@
-[Aurebesh]() font created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
+[Domabesh]() font created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
 
-A basic [Domabesh]() typeface, based on confirmed source material and unconfirmed conjecture.
+A basic Domabesh typeface, based on confirmed source material and unconfirmed conjecture.
 
 _This font is free for everyone forever. You may use it for any personal or commercial purpose you wish._
 
