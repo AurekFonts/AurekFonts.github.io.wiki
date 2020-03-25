@@ -1,0 +1,10 @@
+A cursive-script form of Aurebesh, inspired by the faux-sincerity displayed by Chancellor Palpatine. 
+
+_This font is free for everyone forever. You may use it for any personal or commercial purpose you wish._
+
+[Download (beta) (.OTF)](https://github.com/AurekFonts/Aurebesh_Sheev/raw/master/Aurebesh_Sheev_beta.otf)
+
+# Examples
+![Aurebesh_Sheev example image](https://github.com/AurekFonts/Aurebesh_Sheev/blob/master/Aurebesh_Sheev_beta-example.png?raw=true "Example: Order 66")
+# Characters
+![Aurebesh_Sheev character set](https://github.com/AurekFonts/Aurebesh_Sheev/blob/master/Aurebesh_Sheev_beta-charset.png?raw=true "Aurebesh_Sheev_beta character set")
