@@ -1,6 +1,6 @@
 Created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
 
-A basic [Domabesh]() typeface, based on confirmed source material and unconfirmed conjecture. Open source "Domabesh"-alphabet font for screens._
+A basic [Domabesh]() typeface, based on confirmed source material and unconfirmed conjecture.
 
 [Download (beta) (.OTF)](https://github.com/AurekFonts/Domabesh_Console/raw/master/Domabesh_Console_beta.otf)
 
