@@ -1,3 +1,5 @@
+by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts)
+
 A cursive-script form of Aurebesh, inspired by the faux-sincerity displayed by Chancellor Palpatine. 
 
 _This font is free for everyone forever. You may use it for any personal or commercial purpose you wish._
