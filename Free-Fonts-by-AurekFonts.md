@@ -1,8 +1,6 @@
-AurekFonts is us! These fonts are free to use throughout the universe in perpetuity forever, even by megacorps (but know this, megacorps: when your towers fall and your captive employees are freed, they and we will not regard you fondly, but feast gadly upon your mega-corpse and the full fruits of our labor). If you would like to thank us or ask a question, send a tweet to [@AurekFonts](https://twitter.com/AurekFonts). If you want to support this free project, follow us on twitter and then hold your horses while we get some sort of patreon set up.
+These fonts were created for the use of fans and artists. Many of them were created to fill a niche that we felt existed among Aurebesh fonts. They are free for everyone forever. You may use them for any personal or commercial purpose you wish
 
-These fonts were created for the use of fans and artists. Many of them were created to fill a niche that we felt existed among Aurebesh fonts.
-
-- [Aurebesh_Rodian](https://aurekfonts.github.io/#aurebesh_rodian) (a curvy Aurebesh font)
+- [Aurebesh_Rodian](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Rodian-(Free)) (a curvy Aurebesh font)
 - [Aurebesh_Sheev](https://aurekfonts.github.io/#aurebesh_sheev) (a cursive-script Aurebesh font)
 - [Domabesh_Console](https://aurekfonts.github.io/#domabesh_console) (based on Domabesh as seen in the City of Jedha)
 - [Docking Bay 94](https://aurekfonts.github.io/#docking-bay-94) (based on the numerals seen in Mos Eisley Space Port)
