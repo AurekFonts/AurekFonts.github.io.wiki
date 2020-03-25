@@ -1,8 +1,8 @@
 These fonts were created for the use of fans and artists. Many of them were created to fill a niche that we felt existed among Aurebesh fonts. They are free for everyone forever. You may use them for any personal or commercial purpose you wish
 
 - [Aurebesh_Rodian](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Rodian-(Free)) (a curvy Aurebesh font)
-- [Aurebesh_Sheev](https://aurekfonts.github.io/#aurebesh_sheev) (a cursive-script Aurebesh font)
-- [Domabesh_Console](https://aurekfonts.github.io/#domabesh_console) (based on Domabesh as seen in the City of Jedha)
+- [Aurebesh_Sheev](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Sheev-(Free)) (a cursive-script Aurebesh font)
+- [Domabesh_Console](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Domabesh_Console-(Free)) (based on Domabesh as seen in the City of Jedha)
 - [Docking Bay 94](https://aurekfonts.github.io/#docking-bay-94) (based on the numerals seen in Mos Eisley Space Port)
 - [Aurebesh_OmaTres](https://aurekfonts.github.io/#aurebesh_omatres) (Aurebesh based on the Opening Crawl)
 - OldTongue_Yavin _(coming soon)_
