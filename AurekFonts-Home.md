@@ -21,7 +21,7 @@ Canon:
 Legends:
 - [Common Sith Fonts]()
 - [Ewokese Fonts]()
-- [Nal-Huttese (old) Fonts]
+- [Nal-Huttese (old) Fonts]()
 - [Fonts for Unknown-Scripts (Legends)]()
 
 
