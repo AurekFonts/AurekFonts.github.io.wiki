@@ -2,6 +2,8 @@ by [AurekFonts]()
 
 A friendly-looking alternative to angular Aurebesh fonts. Inspired by Greedo's jaunty movements and long, suction-cupped fingers.
 
+_This font is free for everyone forever. You may use it for any personal or commercial purpose you wish._
+
 [Download (beta) (.OTF)](https://github.com/AurekFonts/Aurebesh_Rodian/raw/master/Aurebesh_Rodian_beta.otf)
 
 # Examples
