@@ -2,6 +2,8 @@ Created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/
 
 A basic [Domabesh]() typeface, based on confirmed source material and unconfirmed conjecture.
 
+_This font is free for everyone forever. You may use it for any personal or commercial purpose you wish._
+
 [Download (beta) (.OTF)](https://github.com/AurekFonts/Domabesh_Console/raw/master/Domabesh_Console_beta.otf)
 
 # Examples
