@@ -1,4 +1,4 @@
-[Aurebesh]() font created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
+[Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts) font created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
 
 Based on the opening crawl, and named for John Williams' cameo character, Oma Tres.
 _NOTE: This one really is a work in progress. None of the lower-case letters have been added._
