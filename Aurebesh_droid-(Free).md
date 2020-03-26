@@ -1,6 +1,6 @@
 ★★★★★
 
-[Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts) created by [Stormtrooper On Weekends]() ([facebook](https://www.facebook.com/StormtrooperOnWeekends/)) in 2019.
+[Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts) font created by [Stormtrooper On Weekends]() ([facebook](https://www.facebook.com/StormtrooperOnWeekends/)) in 2019.
 
 "This font is based on the droid version of the Aurebesh typeface used in Star Wars."
 
