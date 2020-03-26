@@ -4,5 +4,5 @@ The Old Tongue is a script which was carved into stone pillars at the hidden Reb
 
 Possibly the most interesting thing about the now-official version of the Old Tongue is the way it seems to try to link the existence of High Galactic (otherwise known as the real-world Roman Alphabet) and Aurebesh into a family tree. Each letter in the Old Tongue resembles two glyphs: a High Galactic glyph and the corresponding Aurebesh glyph. Thus, we can imagine how both alphabets could have descended from this one ancient writing system, in much the same way as [many modern Alphabets descended alongside each other from earlier and earlier writing systems](https://en.wikipedia.org/wiki/History_of_the_alphabet#Descendants_of_the_Aramaic_abjad).
 
-# Free Personal + Commercial Aurebesh Fonts
+# Free Personal + Commercial Old Tongue Fonts
 - [OldTongue_Yavin](https://github.com/AurekFonts/AurekFonts.github.io/wiki/OldTongue-Yavin-(Free)) (Old Tongue font with extended punctuation)
