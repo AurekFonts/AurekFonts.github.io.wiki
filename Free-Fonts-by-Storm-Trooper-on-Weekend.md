@@ -1,0 +1,4 @@
+Stormtrooper on Weekends said the following in a private message: "Yeah im not charging for it.. only donations for those willing 👍🏼". You can [make a donation here](https://www.paypal.me/kitgutierrez).
+
+- [Aurebesh_droid](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_droid-(Free)) (Aurebesh font based on the Droid Depot)
+- [Aurebesh_english]()
