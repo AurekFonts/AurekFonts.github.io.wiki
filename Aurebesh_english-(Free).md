@@ -1,6 +1,6 @@
 ★★★★★
 
-[High Galactic (roman)](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts) font created by [Stormtrooper On Weekends](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-Stormtrooper-on-Weekends) ([facebook](https://www.facebook.com/StormtrooperOnWeekends/)) in 2019.
+[High Galactic (roman)]() font created by [Stormtrooper On Weekends](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-Stormtrooper-on-Weekends) ([facebook](https://www.facebook.com/StormtrooperOnWeekends/)) in 2019.
 
 "This font is based on the english version of the Star Wars font Aurebesh."
 
