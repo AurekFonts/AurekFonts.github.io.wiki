@@ -5,7 +5,7 @@ Aurebesh Fonts and Other Resources
 # Fonts Sorted by Script/Alphabet
 ## Canon:
 - [Aurebesh fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts)
-  - [Domabesh Fonts]()
+  - [Domabesh Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Domabesh-Fonts)
   - [Dishabesh Fonts]()
   - [High-Galactic (Roman) Fonts]()
 - [Clynese (Corellian) Fonts]()
