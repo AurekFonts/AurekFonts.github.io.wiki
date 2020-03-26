@@ -1,4 +1,4 @@
-![Aurebesh_Sheev example image](https://github.com/AurekFonts/Aurebesh_Sheev/blob/master/Aurebesh_Sheev_beta-example.png?raw=true "Aurebesh_Sheev example: Order 66")
+![Aurebesh_Sheev example image](https://github.com/AurekFonts/Aurebesh_Sheev/blob/master/Aurebesh_Sheev_beta-example.png?raw=true "Aurebesh_Sheev example: Order 66 (yes there's a typo, sorry)")
 
 [Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts) font Created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
 
