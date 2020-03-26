@@ -1,6 +1,6 @@
 ![Aurebesh_english Example](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/aurebesh-english-example.png?raw=true "Aurebesh_english example")
 
-[High Galactic [Latin] Alphabet](https://github.com/AurekFonts/AurekFonts.github.io/wiki/High-Galactic-[Latin]-Alphabet) font created by [Stormtrooper On Weekends](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-Stormtrooper-on-Weekends) ([facebook](https://www.facebook.com/StormtrooperOnWeekends/)) in 2019.
+[High Galactic [Latin] Alphabet](https://github.com/AurekFonts/AurekFonts.github.io/wiki/High-Galactic-[Latin]-Alphabet-Fonts) font created by [Stormtrooper On Weekends](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-Stormtrooper-on-Weekends) ([facebook](https://www.facebook.com/StormtrooperOnWeekends/)) in 2019.
 
 "This font is based on the english version of the Star Wars font Aurebesh."
 
