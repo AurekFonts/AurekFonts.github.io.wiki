@@ -1,3 +1,5 @@
+![OldTongue-Yavin](https://github.com/AurekFonts/OldTongue-Yavin/blob/master/OldTongue_Yavin-example.png?raw=true "OldTongue-Yavin")
+
 [Old Tongue]() font created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
 
 Based on _Galaxy's Edge_ material. Main alphabet is canon, numbers and punctuation are added.
@@ -6,7 +8,6 @@ _This font is free for everyone forever. You may use it for any personal or comm
 
 [Download (beta) (.OTF)](https://github.com/AurekFonts/OldTongue-Yavin/raw/master/OldTongue_Yavin.otf)
 
-# Examples
-![OldTongue-Yavin example](https://github.com/AurekFonts/OldTongue-Yavin/blob/master/OldTongue_Yavin-example.png?raw=true)
+
 # Characters
 ![OldTongue-Yavin character set](https://github.com/AurekFonts/OldTongue-Yavin/blob/master/OldTongue_Yavin-charset.png?raw=true)
