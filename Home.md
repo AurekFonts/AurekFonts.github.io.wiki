@@ -2,7 +2,7 @@
 Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!). We are in the never-ending process of collecting old and new in-universe fonts for a galaxy far, far away....
 
 # Fonts Sorted by Script/Alphabet
-## Canon:
+## Canon Scripts:
 - [Aurebesh fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts)
   - [Domabesh Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Domabesh-Fonts)
   - Dishabesh Fonts _(coming soon)_
@@ -17,13 +17,13 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
 - Outer Rim Basic (aka Nal-Huttese) Fonts _(coming soon)_
 - Trade Federation Fonts _(coming soon)_
 - Fonts for Unknown-Scripts (Canon) _(coming soon)_
-## Legends:
+## _Legends_ Scripts:
 - Common Sith Fonts _(coming soon)_
 - Ewokese Fonts _(coming soon)_
 - Nal-Huttese (aka Outer Rim Basic) Fonts _(coming soon)_
 - Fonts for Unknown-Scripts (Legends) _(coming soon)_
-## Fanon _(coming later)_
-
+## Fanon Scripts
+- _(tbd)_
 
 # Fonts Sorted by License
 ## Free Personal + Commercial Fonts
