@@ -4,7 +4,7 @@ Aurebesh Fonts and Other Resources
 
 # Search Fonts by Script/Alphabet
 ## Canon:
-- [Aurebesh Fonts]()
+- [Aurebesh fonts]()
   - [Domabesh Fonts]()
   - [Dishabesh Fonts]()
   - [High-Galactic (Roman) Fonts]()
