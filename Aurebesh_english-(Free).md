@@ -1,4 +1,4 @@
-★★★★★
+![Aurebesh_english Example](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/aurebesh-english-example.png?raw=true "Aurebesh_english example")
 
 [High Galactic (roman)]() font created by [Stormtrooper On Weekends](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-Stormtrooper-on-Weekends) ([facebook](https://www.facebook.com/StormtrooperOnWeekends/)) in 2019.
 
@@ -11,6 +11,6 @@ _Stormtrooper on Weekends said in a private message: "Yeah im not charging for i
 [Download (.ZIP)](https://github.com/AurekFonts/AurekFonts.github.io/raw/master/aurebesh_english.zip)
 
 # Examples:
-![Aurebesh_english Example](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/aurebesh-english-example.png?raw=true)
+
 # Characters:
 ![Aurebesh_english characters](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/aurebesh-english-charset.png?raw=true)
