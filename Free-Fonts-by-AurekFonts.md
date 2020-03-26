@@ -1,4 +1,4 @@
-![AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/banners/aurekfonts-page-banner.png?raw=true "AurekFonts: Aurebesh_Rodian")
+![AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/banners/aurekfonts-page-banner.png?raw=true "AurekFonts, font: Aurebesh_Rodian")
 
 These fonts were created for the use of fans and artists. Many of them were created to fill a niche that we felt existed among Aurebesh fonts. They are free for everyone forever. You may use them for any personal or commercial purpose you wish
 
