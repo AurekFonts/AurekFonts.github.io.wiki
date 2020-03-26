@@ -22,6 +22,7 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
 - Ewokese Fonts _(coming soon)_
 - Nal-Huttese (aka Outer Rim Basic) Fonts _(coming soon)_
 - Fonts for Unknown-Scripts (Legends) _(coming soon)_
+## Fanon _(coming later)_
 
 
 # Fonts Sorted by License
