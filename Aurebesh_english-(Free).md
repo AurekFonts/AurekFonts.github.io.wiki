@@ -11,6 +11,6 @@ _Stormtrooper on Weekends said in a private message: "Yeah im not charging for i
 [Download (.ZIP)](https://github.com/AurekFonts/AurekFonts.github.io/raw/master/aurebesh_english.zip)
 
 # Examples:
-![Aurebesh_english Example]()
+![Aurebesh_english Example](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/aurebesh-english-example.png?raw=true)
 # Characters:
-![Aurebesh_english characters]()
+![Aurebesh_english characters](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/aurebesh-english-charset.png?raw=true)
