@@ -9,7 +9,5 @@ _This font is free for everyone forever. You may use it for any personal or comm
 
 [Download (beta) (.OTF)](https://github.com/AurekFonts/Aurebesh_OmaTres/raw/master/Aurebesh_OmaTres_beta.otf)
 
-# Examples
-
 # Characters
 ![Aurebesh_OmaTres Character Set](https://github.com/AurekFonts/Aurebesh_OmaTres/blob/master/Aurebesh_OmaTres-charset.png?raw=true)
