@@ -18,6 +18,7 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
 - Trade Federation Fonts _(coming soon)_
 - Fonts for Unknown-Scripts (Canon) _(coming soon)_
 ## _Legends_ Scripts:
+- Atrisian _(coming soon)_
 - Common Sith Fonts _(coming soon)_
 - Ewokese Fonts _(coming soon)_
 - Nal-Huttese (aka Outer Rim Basic) Fonts _(coming soon)_
