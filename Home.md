@@ -6,23 +6,23 @@ Aurebesh Fonts and Other Resources
 ## Canon:
 - [Aurebesh fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts)
   - [Domabesh Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Domabesh-Fonts)
-  - [Dishabesh Fonts]()
-  - [High-Galactic (Roman) Fonts]()
-- [Clynese (Corellian) Fonts]()
-- [Geonosian Fonts]()
-- [Mandalorian Fonts]()
-- [Naboo Fonts]()
-  - [Naboo Futhark Fonts]()
-  - [Naboo Futhork Fonts]()
-- [Nal-Huttese (new) Fonts]()
-- [Old-Tongue Fonts]()
-- [Trade Federation Fonts]()
-- [Fonts for Unknown-Scripts (Canon)]()
+  - Dishabesh Fonts _(coming soon)_
+  - High-Galactic (Roman) Fonts _(coming soon)_
+- Clynese (Corellian) Fonts _(coming soon)_
+- Geonosian Fonts _(coming soon)_
+- Mandalorian Fonts _(coming soon)_
+- Naboo Fonts _(coming soon)_
+  - Naboo Futhark Fonts _(coming soon)_
+  - Naboo Futhork Fonts _(coming soon)_
+- Outer Rim Basic (aka Nal-Huttese) Fonts _(coming soon)_
+- Fonts for the Old Tongue _(coming soon)_
+- Trade Federation Fonts _(coming soon)_
+- Fonts for Unknown-Scripts (Canon) _(coming soon)_
 ## Legends:
-- [Common Sith Fonts]()
-- [Ewokese Fonts]()
-- [Nal-Huttese (old) Fonts]()
-- [Fonts for Unknown-Scripts (Legends)]()
+- Common Sith Fonts _(coming soon)_
+- Ewokese Fonts _(coming soon)_
+- Nal-Huttese (aka Outer Rim Basic) Fonts _(coming soon)_
+- Fonts for Unknown-Scripts (Legends) _(coming soon)_
 
 
 # Fonts Sorted by License
