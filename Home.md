@@ -13,7 +13,7 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
 - Naboo Fonts _(coming soon)_
   - Naboo Futhark Fonts _(coming soon)_
   - Naboo Futhork Fonts _(coming soon)_
-- Fonts for the Old Tongue _(coming soon)_
+- [Fonts for the Old Tongue](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Fonts-for-the-Old-Tongue)
 - Outer Rim Basic (aka Nal-Huttese) Fonts _(coming soon)_
 - Trade Federation Fonts _(coming soon)_
 - Fonts for Unknown-Scripts (Canon) _(coming soon)_
