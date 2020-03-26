@@ -1,5 +1,3 @@
-★★★
-
 [Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts) created by [Boba Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-Boba-Fonts-%28Davide-Canavero%29) ca. 1999.
 
 Aurek-Besh is a simple Aurebesh font based directly off of the West End Star Wars RPG. Aurek-Besh also includes a "narrow" version. Sadly, it has been horizontally squashed to make it narrow, messing with the line thicknesses. But this is a good go-to for the classic look for free.
