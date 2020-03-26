@@ -4,6 +4,7 @@ Aurebesh is by far the most common script used in the Star Wars galaxy. Aurebesh
 
 # Free Personal + Commercial Aurebesh Fonts
 - [Aurebesh_Rodian](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Rodian-(Free)) (a curvy Aurebesh font)
+- [Aurebesh_droid](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_droid-(Free)) (Aurebesh font based on the Droid Depot)
 - [Aurebesh_Sheev](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Sheev-(Free)) (a cursive-script Aurebesh font)
 - [Aurebesh_OmaTres](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_OmaTres-(Free)) (Aurebesh based on the Opening Crawl)
 - [Docking Bay 94](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Docking-Bay-94-(Free)) (Aurebesh font based on the numerals seen in Mos Eisley Space Port)
