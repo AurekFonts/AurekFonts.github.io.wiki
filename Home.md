@@ -6,7 +6,7 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
 - [Aurebesh fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts)
   - [Domabesh Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Domabesh-Fonts)
   - Dishabesh Fonts _(coming soon)_
-  - High-Galactic (Roman) Fonts _(coming soon)_
+  - High-Galactic [Latin] Fonts _(coming soon)_
 - Clynese (Corellian) Fonts _(coming soon)_
 - Geonosian Fonts _(coming soon)_
 - Mandalorian Fonts _(coming soon)_
