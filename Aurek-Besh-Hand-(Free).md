@@ -6,6 +6,8 @@ Aurek-Besh Hand is probably the first available hand-written Aurebesh font. It's
 
 _According to his archived site, this fonts are free: ["All the fonts presented in this site are freeware: no payment is required for their use. You can distribute them but remember to keep intact the zip archives. Freeware is E-mailware: if you like the fonts send me a message. Let me know also if you use them in your site."](https://web.archive.org/web/20010719193340/http://www.swfans.net/multimedia/bobafonts/about.shtml)_
 
+[Download (.ZIP)](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/boba-fonts_aurek-besh-hand.zip)
+
 # Examples:
 ![Aurek-Besh Hand example](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/aurek-besh-hand-example.png?raw=true)
 
