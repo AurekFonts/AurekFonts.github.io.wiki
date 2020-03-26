@@ -28,7 +28,7 @@ Aurebesh Fonts and Other Resources
 # Search Fonts by License
 ## Free Personal + Commercial Fonts
 _These fonts free to use for any private or commercial purpose._
-- [Free Fonts by AurekFonts]()
+- [Free Fonts by AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts)
 - [Free Fonts by Boba Fonts]()
 - [Free Fonts by Erikstormtrooper]()
 
