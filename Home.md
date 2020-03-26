@@ -6,14 +6,14 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
 - [Aurebesh fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts)
   - [Domabesh Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Domabesh-Fonts)
   - Dishabesh Fonts _(coming soon)_
-  - High-Galactic [Latin] Fonts _(coming soon)_
+  - [High-Galactic [Latin] Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/High-Galactic-%5BLatin%5D-Alphabet-Fonts)
+  - [Fonts for the Old Tongue](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Fonts-for-the-Old-Tongue)
 - Clynese (Corellian) Fonts _(coming soon)_
 - Geonosian Fonts _(coming soon)_
 - Mandalorian Fonts _(coming soon)_
 - Naboo Fonts _(coming soon)_
   - Naboo Futhark Fonts _(coming soon)_
   - Naboo Futhork Fonts _(coming soon)_
-- [Fonts for the Old Tongue](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Fonts-for-the-Old-Tongue)
 - Outer Rim Basic (aka Nal-Huttese) Fonts _(coming soon)_
 - Trade Federation Fonts _(coming soon)_
 - Fonts for Unknown-Scripts (Canon) _(coming soon)_
@@ -21,6 +21,7 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
 - Common Sith Fonts _(coming soon)_
 - Ewokese Fonts _(coming soon)_
 - Nal-Huttese (aka Outer Rim Basic) Fonts _(coming soon)_
+- Trade Huttese (aka the language from the Pizza Hut boxes) _(coming soon)_
 - Fonts for Unknown-Scripts (Legends) _(coming soon)_
 ## Fanon Scripts
 - _(tbd)_
