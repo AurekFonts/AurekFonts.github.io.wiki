@@ -14,8 +14,8 @@ Aurebesh Fonts and Other Resources
 - Naboo Fonts _(coming soon)_
   - Naboo Futhark Fonts _(coming soon)_
   - Naboo Futhork Fonts _(coming soon)_
-- Outer Rim Basic (aka Nal-Huttese) Fonts _(coming soon)_
 - Fonts for the Old Tongue _(coming soon)_
+- Outer Rim Basic (aka Nal-Huttese) Fonts _(coming soon)_
 - Trade Federation Fonts _(coming soon)_
 - Fonts for Unknown-Scripts (Canon) _(coming soon)_
 ## Legends:
@@ -34,8 +34,8 @@ _These fonts free to use for any private or commercial purpose._
 
 ## Free Non-Commercial Fonts
 _These fonts are free to use for private purposes, but require that you purchase commercial licenses if you want to sell something that uses one of the fonts in question._
-- [Free NC Fonts by Pixel Sagas](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-NC-Fonts-by-Pixel-Sagas-(Neale-Davidson))
 - [Free NC Fonts by Erikstormtrooper](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-NC-Fonts-by-Erikstormtrooper)
+- [Free NC Fonts by Pixel Sagas](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-NC-Fonts-by-Pixel-Sagas-(Neale-Davidson))
 
 ## License Required Fonts
 _These fonts are not free. They require you to purchase a license even to use them privately. You may need to buy an **additional** license to use them commercially._
