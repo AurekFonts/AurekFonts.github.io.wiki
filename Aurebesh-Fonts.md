@@ -1,4 +1,4 @@
-![Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/banners/aurebesh-banner.png?raw=true "Aurebesh")
+![Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/banners/aurebesh-banner.png?raw=true "Aurebesh, font: Sacul")
 
 Aurebesh is by far the most common script used in the Star Wars galaxy. Aurebesh has two variants, presently known as [Domabesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Domabesh-Fonts) and [Dishabesh](), which have separate pages.
 
