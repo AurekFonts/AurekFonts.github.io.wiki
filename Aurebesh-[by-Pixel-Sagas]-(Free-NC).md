@@ -7,4 +7,4 @@ _This font is free for personal use only. A commercial license may be obtained f
 [Free for personal use at dafont.com](https://www.dafont.com/aurebesh.font)
 
 # Characters (via dafont.com)
-![Aurebesh [by Pixel Sagas]](https://www.dafont.com/img/charmap/a/u/aurebesh_cantina3.png)
+![Aurebesh [by Pixel Sagas]](https://www.dafont.com/img/charmap/a/u/aurebesh0.png)
