@@ -2,7 +2,7 @@
 # AurekFonts
 Aurebesh Fonts and Other Resources
 
-# Search Fonts by Script/Alphabet
+# Fonts Sorted by Script/Alphabet
 ## Canon:
 - [Aurebesh fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts)
   - [Domabesh Fonts]()
@@ -25,7 +25,7 @@ Aurebesh Fonts and Other Resources
 - [Fonts for Unknown-Scripts (Legends)]()
 
 
-# Search Fonts by License
+# Fonts Sorted by License
 ## Free Personal + Commercial Fonts
 _These fonts free to use for any private or commercial purpose._
 - [Free Fonts by AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts)
