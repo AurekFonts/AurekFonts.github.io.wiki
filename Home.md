@@ -45,7 +45,7 @@ _These fonts are free to use for private purposes, but require that you purchase
 
 ## License Required Fonts
 _These fonts are not free. They require you to purchase a license even to use them privately. You may need to buy an **additional** license to use them commercially._
-
+- [License Required Fonts by Louie Mantia](https://github.com/AurekFonts/AurekFonts.github.io/wiki/License-Required-Fonts-by-Louie-Mantia)
 -----
 
 # Contact Us
