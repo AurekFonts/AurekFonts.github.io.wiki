@@ -6,7 +6,7 @@ Sacul Basic is "a reinterpretation of existing characters to be a more legible, 
 
 His process is detailed in a [Medium article](https://medium.com/@mantia/a-typeface-from-yesterday-for-tomorrow-today-f84be4bf00bf).
 
-Sacul Basic is packaged along with [Sacul High Alphabet(https://github.com/AurekFonts/AurekFonts.github.io/wiki/Sacul-High-Alphabet-(License-Required)), which, as its name suggests, is a [High Galactic [Latin] Alphabet](https://github.com/AurekFonts/AurekFonts.github.io/wiki/High-Galactic-%5BLatin%5D-Alphabet-Fonts) version of the font.
+Sacul Basic is packaged along with [Sacul High Alphabet](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Sacul-High-Alphabet-(License-Required)), which, as its name suggests, is a [High Galactic [Latin] Alphabet](https://github.com/AurekFonts/AurekFonts.github.io/wiki/High-Galactic-%5BLatin%5D-Alphabet-Fonts) version of the font.
 
 # License
 _This font is **NOT** free. Please purchase the necessary licenses, linked below._
