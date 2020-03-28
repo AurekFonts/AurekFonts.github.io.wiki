@@ -1,4 +1,4 @@
-![Aurebesh_Rodian_Console example image](https://github.com/AurekFonts/Aurebesh_Rodian/blob/master/Aurebesh%20Rodian%20example.png?raw=true "Aurebesh_Rodian example: Needo Kableedo's")
+![Aurebesh_Rodian example image](https://github.com/AurekFonts/Aurebesh_Rodian/blob/master/Aurebesh%20Rodian%20example.png?raw=true "Aurebesh_Rodian example: Needo Kableedo's")
 
 [Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts) font created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
 
