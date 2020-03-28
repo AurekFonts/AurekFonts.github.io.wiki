@@ -7,4 +7,3 @@ In the "LEGAL MUMBOJUMBO" section of the fonts' readmes is the following: _"This
 - [Mandalorian](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Mandalorian-(Free-NC)) (Mandalorian font based on consoles from _Slave I_)
 - [Metal Rebel](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Metal-Rebel-(Free-NC)) (unknown canon script font, based on the 11 characters on Grey Leader's Y-Wing helmet during the Battle of Endor.)
 
-[Download (.ZIP)](https://github.com/AurekFonts/AurekFonts.github.io/raw/master/metlrebl.zip)
