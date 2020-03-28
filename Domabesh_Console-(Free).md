@@ -9,4 +9,4 @@ _This font is free for everyone forever. You may use it for any personal or comm
 [Download (beta) (.OTF)](https://github.com/AurekFonts/Domabesh_Console/raw/master/Domabesh_Console_beta.otf)
 
 # Characters
-![Domabesh_Console character set](https://github.com/AurekFonts/Domabesh_Console/blob/master/Domabesh_Console-CharacterSet-y.png?raw=true)
+![Domabesh_Console character set](https://github.com/AurekFonts/Domabesh_Console/blob/master/Domabesh_Console-CharacterSet-x.png?raw=true)
