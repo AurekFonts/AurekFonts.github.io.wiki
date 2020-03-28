@@ -6,7 +6,7 @@ A basic Domabesh typeface, based on confirmed source material and unconfirmed co
 
 _This font is free for everyone forever. You may use it for any personal or commercial purpose you wish._
 
-[Download (beta) (.OTF)](https://github.com/AurekFonts/Domabesh_Console/raw/master/Domabesh_Console_beta.otf)
+[Download (beta) (.OTF)](https://github.com/AurekFonts/Domabesh_Console/raw/master/Domabesh_Console_beta-2.otf)
 
 # Characters
 ![Domabesh_Console character set](https://github.com/AurekFonts/Domabesh_Console/blob/master/Domabesh_Console-CharacterSet-x.png?raw=true)
