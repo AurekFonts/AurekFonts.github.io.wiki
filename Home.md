@@ -10,7 +10,7 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
   - [Fonts for the Old Tongue](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Fonts-for-the-Old-Tongue)
 - [Clynese (Corellian) Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Clynese-(Corellian)-Fonts)
 - Geonosian Fonts _(coming soon)_
-- Mandalorian Fonts _(coming soon)_
+- [Mandalorian Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Mandalorian-Fonts)
 - Naboo Fonts _(coming soon)_
   - Naboo Futhark Fonts _(coming soon)_
   - Naboo Futhork Fonts _(coming soon)_
