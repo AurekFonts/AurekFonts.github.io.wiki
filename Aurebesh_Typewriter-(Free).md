@@ -4,8 +4,8 @@
 
 Are there typewriters in space? Maybe, maybe not. This font is one of a very few Serif Aurebesh fonts.
 
-[Download Aurebesh_Typewriter (beta) (.OTF)](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Aurebesh_Typewriter.otf)
-[Download Aurebesh_Typewriter_Light (beta) (.OTF)](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Aurebesh_Typewriter_Light.otf)
+- [Download Aurebesh_Typewriter (beta) (.OTF)](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Aurebesh_Typewriter.otf)
+- [Download Aurebesh_Typewriter_Light (beta) (.OTF)](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Aurebesh_Typewriter_Light.otf)
 
 # Characters
 ![Aurebesh_Typewriter character set](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Aurebesh_Typewriter-charset.png?raw=true "Aurebesh_Typewriter character set")
