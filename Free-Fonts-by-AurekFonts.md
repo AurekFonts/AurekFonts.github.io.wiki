@@ -5,6 +5,7 @@ These fonts were created for the use of fans and artists. Many of them were crea
 - [Aurebesh_Rodian](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Rodian-(Free)) (a curvy Aurebesh font)
 - [Aurebesh_Sheev](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Sheev-(Free)) (a cursive-script Aurebesh font)
 - [Aurebesh_OmaTres](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_OmaTres-(Free)) (Aurebesh based on the Opening Crawl)
+- [Aurebesh_Typewriter](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Typewriter-(Free)) (Aurebesh font for typewriting)
 - [Clynese_Bend](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Clynese_Bend-(Free)) (Clynese font for print and consoles)
 - [Clynese_Hand](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Clynese_Hand-(Free)) (Clynese calligraphy, based on Han Solo's handwriting)
 - [Docking Bay 94](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Docking-Bay-94-(Free)) (based on the numerals seen in Mos Eisley Space Port)
