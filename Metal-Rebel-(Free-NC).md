@@ -11,4 +11,4 @@ To reiterate: _This font is free for personal use only. If you use it for any ot
 [Download (.ZIP)](https://github.com/AurekFonts/AurekFonts.github.io/raw/master/metlrebl.zip)
 
 # Characters
-[Metal Rebel character set](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Metal-Rebel-charset.png?raw=true "Metal Rebel character set")
+![Metal Rebel character set](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Metal-Rebel-charset.png?raw=true "Metal Rebel character set")
