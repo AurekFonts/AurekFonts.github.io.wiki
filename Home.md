@@ -40,6 +40,7 @@ _These fonts free to use for any private or commercial purpose._
 
 ## Free Non-Commercial Fonts
 _These fonts are free to use for private purposes, but require that you purchase commercial licenses if you want to sell something that uses one of the fonts in question._
+- [Free NC Fonts by David Occhino Design](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-NC-Fonts-by-David-Occhino-Design)
 - [Free NC Fonts by Erikstormtrooper](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-NC-Fonts-by-Erikstormtrooper)
 - [Free NC Fonts by Pixel Sagas](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-NC-Fonts-by-Pixel-Sagas-(Neale-Davidson))
 
