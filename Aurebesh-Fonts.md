@@ -15,6 +15,7 @@ Aurebesh is by far the most common script used in the Star Wars galaxy. Aurebesh
 # Free Non-Commercial Aurebesh Fonts
 - [Aurebesh [Pixel Sagas]](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-%5Bby-Pixel-Sagas%5D-(Free-NC)) (Aurebesh font with lighter normal weight)
 - [Aurebesh Cantina](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Cantina-(Free-NC)) (Aurebesh based on film-noir marquees)
+- [Aurebesh New Roman](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-New-Roman-(Free-NC)) (Aurebesh font based on the Times New Roman font-family)
 
 # License Required Aurebesh Fonts
 - [Sacul Basic](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Sacul-Basic-(License-Required))
