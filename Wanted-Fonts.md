@@ -1,0 +1,13 @@
+# R2 via X-Wing Console from ESB
+![](https://i2.wp.com/caps.pictures/198/4k-swempire/full/4k-swempire-starwarsscreencaps.com-6111.jpg?strip=all)
+![](https://i0.wp.com/caps.pictures/198/4k-swempire/full/4k-swempire-starwarsscreencaps.com-6158.jpg?strip=all)
+also seen in TRoS:
+![](https://www.blindltd.com/films/project_23/fullsizeimages/projectimage_15.jpg)
+(reversed horzontally:)
+![](https://www.blindltd.com/films/project_23/fullsizeimages/projectimage_16.jpg)
+![](https://www.blindltd.com/films/project_23/fullsizeimages/projectimage_18.jpg)
+![](https://www.blindltd.com/films/project_23/fullsizeimages/projectimage_13.jpg)
+
+# "Star Wars 76"
+![](https://i.imgur.com/XEJIvi5.png)
+![](https://vignette4.wikia.nocookie.net/starwars/images/5/54/Aethersprite-console.jpg/revision/latest?cb=20070313230505)
