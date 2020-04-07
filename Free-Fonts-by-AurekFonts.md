@@ -3,9 +3,10 @@
 These fonts were created for the use of fans and artists. Many of them were created to fill a niche that we felt existed among Aurebesh fonts. They are free for everyone forever. You may use them for any personal or commercial purpose you wish
 
 - [Ataribesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Ataribesh-(Free)) (8-bit Aurebesh font)
+- [Aurebesh_OmaTres](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_OmaTres-(Free)) (Aurebesh based on the Opening Crawl)
+- [Aurebesh Pixel](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Pixel-(Free)) (Aurebesh pixel-font)
 - [Aurebesh_Rodian](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Rodian-(Free)) (a curvy Aurebesh font)
 - [Aurebesh_Sheev](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Sheev-(Free)) (a cursive-script Aurebesh font)
-- [Aurebesh_OmaTres](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_OmaTres-(Free)) (Aurebesh based on the Opening Crawl)
 - [Aurebesh_Typewriter](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Typewriter-(Free)) (Aurebesh font for typewriting)
 - [Clynese_Bend](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Clynese_Bend-(Free)) (Clynese font for print and consoles)
 - [Clynese_Hand](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Clynese_Hand-(Free)) (Clynese calligraphy, based on Han Solo's handwriting)
