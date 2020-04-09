@@ -2,7 +2,7 @@
 
 These fonts were created for the use of fans and artists. Many of them were created to fill a niche that we felt existed among Aurebesh fonts. They are free for everyone forever. You may use them for any personal or commercial purpose you wish
 
-- [Ataribesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Ataribesh-(Free)) (8-bit Aurebesh font)
+- [Ataribesh (4 Pack)](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Ataribesh-(4-Pack)-(Free)) (8-bit Aurebesh fonts)
 - [Aurebesh_OmaTres](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_OmaTres-(Free)) (Aurebesh based on the Opening Crawl)
 - [Aurebesh Pixel](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Pixel-(Free)) (Aurebesh pixel-font)
 - [Aurebesh_Rodian](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Rodian-(Free)) (a curvy Aurebesh font)
