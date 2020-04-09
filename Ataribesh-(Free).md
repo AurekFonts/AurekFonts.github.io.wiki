@@ -1,4 +1,4 @@
-![Ataribesh example](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Ataribesh-example-2.png?raw=true "Ataribesh example")
+![Ataribesh example](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Ataribesh/images/Ataribesh-example-3.png?raw=true "Ataribesh, Ataribesh Title, Ataribesh Subtitle")
 
 [Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts) font created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
 
