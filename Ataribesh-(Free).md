@@ -2,10 +2,10 @@
 
 [Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts) font created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
 
-Ataribesh is an 8-bit Aurebesh font based on the Sprint 2 font used in many classic arcade and console videogames.
-Ataribesh Titles is a 16-bit Aurebesh font based on the Star Wars logo.
-Ataribesh Subtitles is a 16-bit Aurebesh font based on the Star Wars prequel subtitle logos.
-Ataribesh Sprites is a font of 8-bit sprites.
+- Ataribesh is an 8-bit Aurebesh font based on the Sprint 2 font used in many classic arcade and console videogames.
+- Ataribesh Titles is a 16-bit Aurebesh font based on the Star Wars logo.
+- Ataribesh Subtitles is a 16-bit Aurebesh font based on the Star Wars prequel subtitle logos.
+- Ataribesh Sprites is a font of 8-bit sprites.
 
 _This font is free for everyone forever. You may use it for any personal or commercial purpose you wish._
 
