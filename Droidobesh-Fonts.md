@@ -3,5 +3,5 @@ Droidobesh is a variation of Aurebesh, seen primarily on the walls of the Batuu 
 # Free Personal + Commercial Droidobesh Fonts
 - [Aurebesh_droid](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_droid-(Free)) (Droidobesh font based on the Droid Depot)
 
-# Official Lucasfilm Fonts
+# Official Lucasfilm DroidobeshFonts
 - [Droidobesh Neue BETA](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Droidobesh-Neue-BETA-(Lucasfilm)) (Official Droidobesh font)
