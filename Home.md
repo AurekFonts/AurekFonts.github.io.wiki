@@ -5,6 +5,7 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
 ## Canon Scripts:
 - [Aurebesh fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts)
   - [Domabesh Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Domabesh-Fonts)
+  - [Droidobesh Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Droidobesh-Fonts)
   - Dishabesh Fonts _(coming soon)_
   - [High-Galactic [Latin] Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/High-Galactic-%5BLatin%5D-Alphabet-Fonts)
   - [Fonts for the Old Tongue](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Fonts-for-the-Old-Tongue)
