@@ -48,6 +48,10 @@ _These fonts are free to use for private purposes, but require that you purchase
 ## License Required Fonts
 _These fonts are not free. They require you to purchase a license even to use them privately. You may need to buy an **additional** license to use them commercially._
 - [License Required Fonts by Louie Mantia](https://github.com/AurekFonts/AurekFonts.github.io/wiki/License-Required-Fonts-by-Louie-Mantia)
+
+## Official Lucasfilm Fonts
+_These fonts are only available for license from Lucasfilm. We have no idea how to get one unless you are creating officially licensed Star Wars products. They are displayed here for educational purposes._
+- [Droidobesh Neue BETA](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Droidobesh-Neue-BETA-(Lucasfilm)) (Official Droidobesh font)
 -----
 
 # Contact Us
