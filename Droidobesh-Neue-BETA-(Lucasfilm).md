@@ -2,7 +2,7 @@
 
 [Droidobesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Droidobesh-Fonts) font (official Lucasfilm version) sometime before 2018.
 
-This is an official font used prominently at the Droid Depot at Galaxy's Edge.
+This is a beta version of the official Droidobesh Neue font used prominently at the Droid Depot at Galaxy's Edge.
 
 _We are not hosting this font at this time, as we do not have access to licensing information for it. You can request a license directly from Lucasfilm Ltd. Good luck. (You're gonna need it.)_
 
