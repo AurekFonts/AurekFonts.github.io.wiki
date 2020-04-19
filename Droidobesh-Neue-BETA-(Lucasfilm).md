@@ -8,7 +8,5 @@ _We are not hosting this font at this time, as we do not have access to licensin
 
 For a free similar font, we recommend [Aurebesh_droid](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_droid-%28Free%29).
 
-[Download (.ZIP)](https://github.com/AurekFonts/AurekFonts.github.io/raw/master/aurebesh_droid.zip)
-
 # Characters:
 ![Droidobesh Neue BETA characters](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Droidobesh/DroidobeshNeueBETA-charset.png?raw=true)
