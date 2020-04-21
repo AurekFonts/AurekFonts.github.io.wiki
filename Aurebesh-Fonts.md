@@ -4,9 +4,10 @@ Aurebesh is by far the most common script used in the Star Wars galaxy. Aurebesh
 
 # Free Personal + Commercial Aurebesh Fonts
 - [Ataribesh (4 Pack)](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Ataribesh-(4-Pack)-(Free)) (8-bit Aurebesh fonts)
+- [Aurebesh Calligraphy](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Calligraphy-(Free)) (Brush-stroke calligraphic Aurebesh font)
+- [Aurebesh_OmaTres](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_OmaTres-(Free)) (Aurebesh based on the Opening Crawl)
 - [Aurebesh_Rodian](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Rodian-(Free)) (a curvy Aurebesh font)
 - [Aurebesh_Sheev](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Sheev-(Free)) (a cursive-script Aurebesh font)
-- [Aurebesh_OmaTres](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_OmaTres-(Free)) (Aurebesh based on the Opening Crawl)
 - [Aurebesh_Typewriter](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_Typewriter-(Free)) (Aurebesh font for typewriting)
 - [Aurek-Besh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurek-Besh-(Free)) (standard Aurebesh based on the Star Wars RPG)
 - [Aurek-Besh Hand](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurek-Besh-Hand-(Free)) (hand-letter Aurebesh font)
