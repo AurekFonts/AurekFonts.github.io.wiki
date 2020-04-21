@@ -15,7 +15,7 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
 - Naboo Fonts _(coming soon)_
   - Naboo Futhark Fonts _(coming soon)_
   - Naboo Futhork Fonts _(coming soon)_
-- [Outer Rim Basic (aka Nal-Huttese) Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Outer-Rim-Basic-Fonts)
+- [Outer Rim Basic (formerly Nal-Huttese) Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Outer-Rim-Basic-Fonts)
 - Trade Federation Fonts _(coming soon)_
 - [Ubese Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Ubese-Fonts)
 - Umbaran Fonts _(coming soon)_
@@ -25,7 +25,6 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
 - Atrisian _(coming soon)_
 - Common Sith Fonts _(coming soon)_
 - Ewokese Fonts _(coming soon)_
-- Nal-Huttese (aka Outer Rim Basic) Fonts _(coming soon)_
 - Trade Huttese (aka the language from the Pizza Hut boxes) _(coming soon)_
 - Fonts for Unknown-Scripts (Legends) _(coming soon)_
 
