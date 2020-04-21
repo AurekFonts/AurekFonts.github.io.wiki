@@ -38,6 +38,7 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
 _These fonts free to use for any private or commercial purpose._
 - [Free Fonts by AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts)
 - [Free Fonts by Boba Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-Boba-Fonts-(Davide-Canavero))
+- [Free Fonts by Convallarias Art](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-Convallarias-Art)
 - [Free Fonts by Stormtrooper On Weekends](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-Stormtrooper-on-Weekends)
 
 ## Free Non-Commercial Fonts
