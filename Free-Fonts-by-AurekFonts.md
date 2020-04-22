@@ -12,6 +12,7 @@ These fonts were created for the use of fans and artists. Many of them were crea
 - [Clynese_Hand](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Clynese_Hand-(Free)) (Clynese calligraphy, based on Han Solo's handwriting)
 - [Docking Bay 94](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Docking-Bay-94-(Free)) (based on the numerals seen in Mos Eisley Space Port)
 - [Domabesh_Console](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Domabesh_Console-(Free)) (based on Domabesh as seen in the City of Jedha)
+- [Geonosian PM](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Geonosian-PM-(Free)) (Geonosian font based on Philip Metschan's original design)
 - [OldTongue_Yavin](https://github.com/AurekFonts/AurekFonts.github.io/wiki/OldTongue_Yavin-(Free)) (Old Tongue with extended punctuation)
 - [OuterRimDisplay_BETA](https://github.com/AurekFonts/AurekFonts.github.io/wiki/OuterRimDisplay_BETA-(Free)) (Outer Rim Basic font based on those seen in the Clone Wars series)
 - [Ubese Boushh BETA](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Ubese-Boushh-BETA-(Free)) (Ubese font based on markings on Boushh's clothing)
