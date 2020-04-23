@@ -9,4 +9,4 @@ _This font is free for everyone forever. You may use it for any personal or comm
 [Download (BETA) (.OTF)](https://github.com/AurekFonts/AurekFonts.github.io/raw/master/Mando_AlbansBane/Mando_AlbansBaneBETA.otf)
 
 # Characters
-https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Mando_AlbansBane/Mando_AlbansBane-charset.png?raw=true
+![Mando Alban's Bane characters](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Mando_AlbansBane/Mando_AlbansBane-charset.png?raw=true "Mando Alban's Bane characters")
