@@ -1,0 +1,11 @@
+# Pangrams
+
+Pangrams contain every letter in a given alphabet. A perfect pangram uses every letter exactly once, but in English, these rarely make sense. All the pangrams listed here are Star Wars themed.
+
+Here is a nifty pangram creator: [pangram.me](https://pangram.me/en)
+
+Submit your own Star Wars pangrams here: [AurekFonts@gmail.com](mailto:AurekFonts@gmail.com)
+
+## Pangrams with mixed case
+- Qui-Gon believed the prophecy of Jedi Master Ozaxis, made Skywalker the Chosen One. _by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts)_
+- 
