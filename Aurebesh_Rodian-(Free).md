@@ -4,9 +4,11 @@
 
 A friendly-looking alternative to angular Aurebesh fonts. Inspired by Greedo's jaunty movements and long, suction-cupped fingers.
 
+Now comes in 4 fun flavours: Regular, Oblique, Outline, and Oblique Outline!
+
 _This font is free for everyone forever. You may use it for any personal or commercial purpose you wish._
 
-[Download (beta) (.OTF)](https://github.com/AurekFonts/Aurebesh_Rodian/raw/master/Aurebesh_Rodian_beta.otf)
+[Download (.ZIP)](https://github.com/AurekFonts/AurekFonts.github.io/raw/master/Aurebesh%20Rodian/Aurebesh_Rodian.zip)
 
 # Characters
 ![Aurebesh_Rodian character set](https://github.com/AurekFonts/Aurebesh_Rodian/blob/master/Aurebesh_Rodian-charset.png?raw=true "Aurebesh_Rodian character set")
