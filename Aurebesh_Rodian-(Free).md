@@ -6,6 +6,8 @@ A friendly-looking alternative to angular Aurebesh fonts. Inspired by Greedo's j
 
 Now comes in 4 fun flavours: Regular, Oblique, Outline, and Oblique Outline!
 
+![Aurebesh Rodian Oblique Outline example](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Aurebesh%20Rodian/Aurebesh_Rodian-oblique-outline-example.png?raw=true "Aurebesh Rodian Oblique Outline example: Quarian United League of Podracing")
+
 _This font is free for everyone forever. You may use it for any personal or commercial purpose you wish._
 
 [Download (.ZIP)](https://github.com/AurekFonts/AurekFonts.github.io/raw/master/Aurebesh%20Rodian/Aurebesh_Rodian.zip)
