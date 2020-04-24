@@ -7,5 +7,5 @@ Here is a nifty pangram creator: [pangram.me](https://pangram.me/en)
 Submit your own Star Wars pangrams here: [AurekFonts@gmail.com](mailto:AurekFonts@gmail.com)
 
 ## Pangrams with mixed case
-- Qui-Gon believed the prophecy of Jedi Master Ozaxis, made Skywalker the Chosen One. _by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts)_
-- 
+- Qui-Gon believed the prophecy of Jedi Master Ozaxis, made Skywalker the Chosen One.
+- "Judge me by my size do you?" Yoda inquired of his vexed apprentice, Luke Skywalker.
