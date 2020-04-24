@@ -55,6 +55,11 @@ _These fonts are only available for license from Lucasfilm. We have no idea how 
 
 - [Droidobesh Neue BETA](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Droidobesh-Neue-BETA-(Lucasfilm)) (Official Droidobesh font)
 -----
+# Pangrams
+
+[Here](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Pangrams) is a list of Star Wars-themed pangrams for testing your fonts.
+
+-----
 
 # Contact Us
 If you have a font you would like to archive with us, you can message us on [@AurekFonts](https://twitter.com/AurekFonts) on twitter, or email us at [AurekFonts@gmail.com](mailto:AurekFonts@gmail.com).
