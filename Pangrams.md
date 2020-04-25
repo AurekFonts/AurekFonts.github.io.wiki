@@ -15,3 +15,4 @@ Submit your own Star Wars pangrams here: [AurekFonts@gmail.com](mailto:AurekFont
 ### 4. Jedi Knight: Sword-carrying wizard, quoting flavorless maxims about peace.
 ![Sith Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/SithPangram.png?raw=true)
 ### 5. Han plays Straight Staves (quite good); Lando just swipes an extra Sylop (Zero) to make Full Sabacc!
+![Sabacc Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/SabaccPangram.png?raw=true)
