@@ -7,14 +7,20 @@ Here is a nifty pangram creator: [pangram.me](https://pangram.me/en)
 Submit your own Star Wars / Aurebesh pangrams here: [AurekFonts@gmail.com](mailto:AurekFonts@gmail.com)
 
 ## Pangrams for 26 glyphs
-### 1. Qui-Gon believed the prophecy of Jedi Master Ozaxis, made Skywalker the Chosen One.
-### 2. "Judge me by my size do you?" Yoda inquired of Luke Skywalker, his vexed apprentice.
+### 1. A Jedi acknowledges vanity, for quiet humility buries unexorcized pride. (61)
+![Jedi Wisdom Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/JediPangram3.png?raw=true)
+### 2. "Judge me by my size do you?" Yoda inquired of Luke Skywalker, his vexed apprentice. (65)
 ![Yoda Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/YodaPangram.png?raw=true)
-### 3. In a far galaxy, quiet Jawas have immobilized Spock.
-(from [The Daily Pangram](https://dailypangram.tumblr.com/post/587474301/409))
-### 4. Jedi Knight: Sword-carrying wizard, quoting flavorless maxims about peace.
+### 3. Jedi Knight: Sword-carrying wizard, quoting flavorless maxims about peace. (62)
 ![Sith Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/SithPangram.png?raw=true)
-### 5. Han plays Straight Staves (quite good); Lando just swipes an extra Sylop (Zero) to make Full Sabacc!
+### 4. How many explosions did Jezka survive before she quit podracing? (54) ![Podracing Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/PodracingPangram.png?raw=true)
+### 4. Han plays Straight Staves (quite good); Lando just swipes an extra Sylop (Zero) to make Full Sabacc! (78)
 ![Sabacc Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/SabaccPangram.png?raw=true)
-### 6. A Jedi acknowledges vanity, for quiet humility buries unexcorsized pride.
-![Jedi Wisdom Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/JediPangram2.png?raw=true)
+### 5. Qui-Gon believed the prophecy of Jedi Master Ozaxis, made Skywalker the Chosen One. (68)
+### 6. In a far galaxy, quiet Jawas have immobilized Spock. (42)
+(from [The Daily Pangram](https://dailypangram.tumblr.com/post/587474301/409))
+
+## Pangrams for 34 glyphs (26 + ae, ch, eo, kh, ng, oo, sh, th)
+### 1. The quick khaki fox jumped over the lazy dog's shadow making him too late to check the aether's cameo (69)
+(from [u/Bowser_king_of_magic](https://www.reddit.com/r/aurebesh/comments/fcqtqw/pargram_creator/))
+![Khaki Fox](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/KhakiFox.png?raw=true)
