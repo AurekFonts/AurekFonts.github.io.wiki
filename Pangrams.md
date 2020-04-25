@@ -6,7 +6,7 @@ Here is a nifty pangram creator: [pangram.me](https://pangram.me/en)
 
 Submit your own Star Wars pangrams here: [AurekFonts@gmail.com](mailto:AurekFonts@gmail.com)
 
-## Pangrams with mixed case
+## Pangrams for 26 glyphs
 ### 1. Qui-Gon believed the prophecy of Jedi Master Ozaxis, made Skywalker the Chosen One.
 ### 2. "Judge me by my size do you?" Yoda inquired of Luke Skywalker, his vexed apprentice.
 ![Yoda Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/YodaPangram.png?raw=true)
@@ -16,3 +16,5 @@ Submit your own Star Wars pangrams here: [AurekFonts@gmail.com](mailto:AurekFont
 ![Sith Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/SithPangram.png?raw=true)
 ### 5. Han plays Straight Staves (quite good); Lando just swipes an extra Sylop (Zero) to make Full Sabacc!
 ![Sabacc Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/SabaccPangram.png?raw=true)
+### 6. A Jedi acknowledges vanity, for quiet humility buries unexcorsized pride.
+![Jedi Wisdom Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/JediPangram2.png?raw=true)
