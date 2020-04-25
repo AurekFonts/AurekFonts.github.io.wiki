@@ -7,6 +7,10 @@ Here is a nifty pangram creator: [pangram.me](https://pangram.me/en)
 Submit your own Star Wars pangrams here: [AurekFonts@gmail.com](mailto:AurekFonts@gmail.com)
 
 ## Pangrams with mixed case
-- Qui-Gon believed the prophecy of Jedi Master Ozaxis, made Skywalker the Chosen One.
-- "Judge me by my size do you?" Yoda inquired of Luke Skywalker, his vexed apprentice. ![Yoda Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/YodaPangram.png?raw=true)
-- In a far galaxy, quiet Jawas have immobilized Spock. (from [The Daily Pangram](https://dailypangram.tumblr.com/post/587474301/409))
+### 1. Qui-Gon believed the prophecy of Jedi Master Ozaxis, made Skywalker the Chosen One.
+### 2. "Judge me by my size do you?" Yoda inquired of Luke Skywalker, his vexed apprentice.
+![Yoda Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/YodaPangram.png?raw=true)
+### 3. In a far galaxy, quiet Jawas have immobilized Spock.
+(from [The Daily Pangram](https://dailypangram.tumblr.com/post/587474301/409))
+### 4. Jedi Knight: Sword-carrying wizard, quoting flavorless maxims about peace.
+![Sith Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/SithPangram.png?raw=true)
