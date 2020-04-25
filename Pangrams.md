@@ -4,7 +4,7 @@ Pangrams contain every letter in a given alphabet. A perfect pangram uses every 
 
 Here is a nifty pangram creator: [pangram.me](https://pangram.me/en)
 
-Submit your own Star Wars pangrams here: [AurekFonts@gmail.com](mailto:AurekFonts@gmail.com)
+Submit your own Star Wars / Aurebesh pangrams here: [AurekFonts@gmail.com](mailto:AurekFonts@gmail.com)
 
 ## Pangrams for 26 glyphs
 ### 1. Qui-Gon believed the prophecy of Jedi Master Ozaxis, made Skywalker the Chosen One.
