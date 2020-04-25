@@ -24,3 +24,5 @@ Submit your own Star Wars / Aurebesh pangrams here: [AurekFonts@gmail.com](mailt
 ### 1. The quick khaki fox jumped over the lazy dog's shadow making him too late to check the aether's cameo (69)
 (from [u/Bowser_king_of_magic](https://www.reddit.com/r/aurebesh/comments/fcqtqw/pargram_creator/))
 ![Khaki Fox](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/KhakiFox.png?raw=true)
+### 2. Blackhole, shining dark mid aether, wax cool and quiet high above a joyless chaos of neon zaps. (68)
+![Blackhole](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/BlackholeSun.png?raw=true)
