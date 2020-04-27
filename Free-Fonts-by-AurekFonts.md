@@ -16,4 +16,5 @@ These fonts were created for the use of fans and artists. Many of them were crea
 - [Mando Alban's Bane](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Mando-Alban's-Bane-(Free)) (Knife-cut Mandalorian font)
 - [OldTongue_Yavin](https://github.com/AurekFonts/AurekFonts.github.io/wiki/OldTongue_Yavin-(Free)) (Old Tongue with extended punctuation)
 - [OuterRimDisplay_BETA](https://github.com/AurekFonts/AurekFonts.github.io/wiki/OuterRimDisplay_BETA-(Free)) (Outer Rim Basic font based on those seen in the Clone Wars series)
+- [Protobesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Protobesh-(Free)) (Hand-drawn Protobesh font with two styles)
 - [Ubese Boushh BETA](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Ubese-Boushh-BETA-(Free)) (Ubese font based on markings on Boushh's clothing)
