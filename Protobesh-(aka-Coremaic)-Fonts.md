@@ -5,4 +5,4 @@ Protobesh, or Coremaic, is an ancient script used in some of the Sacred Jedi Tex
 Protobesh may be written horizontally left-to-right or vertically top-to-bottom. There are two main forms seen: a curved form and a more regular square form.
 
 # Free Personal + Commercial Protobesh Fonts
-- [Protobesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Protobesh) (Hand-drawn Protobesh font with two styles)
+- [Protobesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Protobesh-(free)) (Hand-drawn Protobesh font with two styles)
