@@ -1,6 +1,6 @@
-![Protobesh example](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Protobesh/protobesh-example.png?raw=true "Protobesh example: A Jedi acknowledges vanity, for quiet humility buries unexorcized pride.")
+![Protobesh example](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Protobesh/protobesh-example.png?raw=true "Protobesh example: Jedi wisdom")
 
-[Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Protobesh-Fonts) font created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
+[Protobesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Protobesh-Fonts) font created by [AurekFonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-Fonts-by-AurekFonts) in 2020.
 
 Features two styles, based on those seen in _The Rise of Skywalker_:
 - "Coremaic" is the more calligraphic style
