@@ -57,7 +57,7 @@ _These fonts are only available for license from Lucasfilm. We have no idea how 
 -----
 # Pangrams
 
-[Here](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Pangrams) is a list of Star Wars-themed pangrams for testing your fonts.
+[Here is a list](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Pangrams) of Star Wars-themed pangrams for testing your fonts.
 
 -----
 
