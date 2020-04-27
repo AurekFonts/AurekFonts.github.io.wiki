@@ -12,6 +12,9 @@ Welcome to AurekFonts.github.io, an Star Wars Aurebesh font library (and more!).
 - [Clynese (Corellian) Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Clynese-(Corellian)-Fonts)
 - [Geonosian Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Geonosian-Fonts)
 - [Mandalorian Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Mandalorian-Fonts)
+- Sacred Jedi Text Fonts
+  - [Protobesh (aka Coremaic) Fonts](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Protobesh-(aka Coremaic)-Fonts)
+  - "Kitisakullian" Fonts _(coming soon)_
 - Naboo Fonts _(coming soon)_
   - Naboo Futhark Fonts _(coming soon)_
   - Naboo Futhork Fonts _(coming soon)_
