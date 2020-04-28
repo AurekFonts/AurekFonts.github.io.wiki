@@ -1,4 +1,4 @@
-[Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts) font created by [Pixel Sagas](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-NC-Fonts-by-Pixel-Sagas-(Neale-Davidson)) in [year?].
+[Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts) font created by [Pixel Sagas](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Free-NC-Fonts-by-Pixel-Sagas-(Neale-Davidson)) in 2013.
 
 This font, by the late Neale Davidson ([PixelSagas.com](http://www.pixelsagas.com/)), has a slightly lighter weight than the fonts based directly on the RPG like [Aurek-Besh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurek-Besh-(Free)), but it also comes in bold and italics.
 
