@@ -1,3 +1,5 @@
+# JEDI CODE
+
 Without emotion, peace. Without ignorance, knowledge. Without passion, serenity. Without chaos, harmony. Without death, the Force.
 
 The Jedi Code is a meditative pattern to aligning oneself with the Force. Ponder on it regularly and let it guide you to acceptance of the will of the Force.
@@ -17,3 +19,48 @@ During the second phase of each star cycle, a Jedi is offered the chance to alig
 A broken crystal may have a weaker connection to the Force, and may therefore be no longer effective for use in a Lightsabre, but may still be used as a seed for the growth of a new Kyber Crystal formation. Pieces of crystal that are not attuned to the Force are referred to as forcefailed. Forcefailed pieces have a tendency to end up being traded illegally by smugglers and black marketeers as power sources.
 
 When you are one with the Force, the Force will be with you. Always.
+
+-----
+
+# A NOTE
+
+A former teacher of mine once challenged me to explain to someone what the Force was. The challenge was rhetorical, because it was impossible to explain a notion as complex as the Force to someone who did not have a knowledge of it as basic as most adult human beings. I immediately knew that I would fail. The Master was correct.
+
+-----
+
+# A STUDY OF LIGHTSABERS
+
+The Force enhances a blade, making it more agile and precise in the opposite direction of thrust, and powerful enough to cut through a target's flesh or bones. A lightsaber has a distinctive glowing glow, emitting a bright energy field that deals damage to nearby opponents.
+
+-----
+
+# MEDITATIONS
+
+A Jedi is patient, for a Jedi learns from their mistakes.  A Jedi is forgiving, for a Jedi is forgiven their mistakes. A Jedi is patient, for the Force is with them. A Jedi is strong in the Force, for the Force is with them. A Jedi is loyal, for the Force is with them.
+
+A Jedi's most important duty was to protect the people who needed protection. To protect the innocent from the wicked.
+
+A Jedi's greatest weakness is their own lack of faith. A Jedi's deepest need is the conviction that they can make a difference and play a role in helping the greater good. An inability to accept that they cannot always save everyone is the greatest failure of faith that a Jedi can ever overcome.
+
+A Jedi has to be willing to accept blame for their own failures. A Jedi has to strive for true maturity and change, despite every fault and sin, and even the impulses to do wrong.
+
+A Jedi must live in harmony with the Force. As with all Force-based techniques, you must follow the four principles of the Force.
+
+-----
+
+# A NOTE
+
+
+What is real is that which passes through the imagination, not the other way around.
+
+-----
+
+# ON THE PRIDE OF THE ANCIENT JEDI
+
+The Jedi have been guilty of pride for far too long. We now know that we must train ourselves if we are to serve justice in the galaxy. We must become better than we are now. We must learn to do more than brandish lightsabers.
+
+A long time ago, in pathetic attempts to change the galaxy, the Jedi relied upon the Republic's strength to power their machinations. Now, they rely on their powers alone. In this next generation, we must come to terms with our collective shame, too.
+
+Anciently, the Jedi and Sith resided in the galaxy as the rulers of different worlds, and also as the champions of their species. In the era of the Old Republic, the Galactic Republic was the dominant political organization that included both ancient and new species. By the time of the Galactic War, the Republic was divided between two factions: the Republic and the resurgent Sith Empire.
+
+During the war, the Galactic Republic was a much more militaristic society. Houses fought for control of their planets, and, in the case of the Jedi, were those with the greatest strength on their homeworld, Coruscant. When the Jedi discovered the hidden Sith planet, Korriban, they attacked and conquered it, laying siege to it for a year.
