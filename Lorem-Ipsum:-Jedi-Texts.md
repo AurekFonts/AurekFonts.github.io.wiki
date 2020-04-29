@@ -69,4 +69,5 @@ During the war, the Galactic Republic was a much more militaristic society. Hous
 # A GALACTIC TRANSMISSION
 
 The signal amplified the subtle oscillations of the force, rendering it audible to most species as a kind of fluttering flute, leading to the transmission being called The Force Flute. The singing of the flute echoed through the republic and eventually caused people to refer to it as the "new music" of the Jedi Order.
+
 -----
