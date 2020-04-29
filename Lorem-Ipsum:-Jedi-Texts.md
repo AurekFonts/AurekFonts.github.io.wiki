@@ -64,3 +64,9 @@ A long time ago, in pathetic attempts to change the galaxy, the Jedi relied upon
 Anciently, the Jedi and Sith resided in the galaxy as the rulers of different worlds, and also as the champions of their species. In the era of the Old Republic, the Galactic Republic was the dominant political organization that included both ancient and new species. By the time of the Galactic War, the Republic was divided between two factions: the Republic and the resurgent Sith Empire.
 
 During the war, the Galactic Republic was a much more militaristic society. Houses fought for control of their planets, and, in the case of the Jedi, were those with the greatest strength on their homeworld, Coruscant. When the Jedi discovered the hidden Sith planet, Korriban, they attacked and conquered it, laying siege to it for a year.
+
+-----
+# A GALACTIC TRANSMISSION
+
+The signal amplified the subtle oscillations of the force, rendering it audible to most species as a kind of fluttering flute, leading to the transmission being called The Force Flute. The singing of the flute echoed through the republic and eventually caused people to refer to it as the "new music" of the Jedi Order.
+-----
