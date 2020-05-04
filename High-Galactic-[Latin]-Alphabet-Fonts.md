@@ -6,6 +6,7 @@ _Note: Because the High Galactic Alphabet has a real-world counterpart with one 
 
 # Free Personal + Commercial High Galactic Alphabet Fonts
 - [Aurebesh_english](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh_english-(Free)) (High Galactic font based on Batuu's signage.)
+- [Kyber Crystal Display](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Kyber-Crystal-Display-(Free)) (LCD-style font family for [Aurebesh](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Aurebesh-Fonts) and High Galactic)
 
 # License Required High Galactic Alphabet Fonts
 - [Sacul High Alphabet](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Sacul-High-Alphabet-(License-Required)) (High Galactic font, inspired by Tokyo Disneyland Star Tours queue)
