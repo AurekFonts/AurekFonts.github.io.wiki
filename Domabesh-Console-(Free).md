@@ -10,7 +10,7 @@ _This font is free for everyone forever. You may use it for any personal or comm
 
 Updates:
 - _UPDATED 28 March 2020: Q changed to reflect canonical character; number 8 has been fixed._
-- _UPDATED 5 May 2020: X changed to reflect canonical character; overlapping paths have been fixed._
+- _UPDATED 5 May 2020: X changed to reflect canonical character; gaps in B removed; overlapping paths have been fixed._
 
 # Characters
-![Domabesh_Console character set](https://github.com/AurekFonts/Domabesh_Console/blob/master/Domabesh_Console-CharacterSet-x.png?raw=true)
+![Domabesh Console character set](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Domabesh_Console/DomabeshConsole-charset.png?raw=true "Domabesh Console character set")
