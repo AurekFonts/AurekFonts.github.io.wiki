@@ -6,7 +6,7 @@ A basic Domabesh typeface, based on confirmed source material and unconfirmed co
 
 _This font is free for everyone forever. You may use it for any personal or commercial purpose you wish._
 
-[Download (.OTF)](https://github.com/AurekFonts/AurekFonts.github.io/raw/master/Domabesh_Console/DomabeshConsole.otf)
+[Download v2.0.1 (.OTF)](https://github.com/AurekFonts/AurekFonts.github.io/raw/master/Domabesh_Console/DomabeshConsole.otf)
 
 Updates:
 - _UPDATED 28 March 2020: Q changed to reflect canonical character; number 8 has been fixed._
