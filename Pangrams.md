@@ -7,8 +7,10 @@ Here is a nifty pangram creator: [pangram.me](https://pangram.me/en)
 Submit your own Star Wars / Aurebesh pangrams here: [AurekFonts@gmail.com](mailto:AurekFonts@gmail.com)
 
 ## Pangrams for 26 glyphs
-### 1. A Jedi acknowledges vanity, for quiet humility buries unexorcized pride. (61)
+### 1a. A Jedi acknowledges vanity, for quiet humility buries unexorcized pride. (61)
 ![Jedi Wisdom Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/JediPangram3.png?raw=true)
+### 1b. A Jedi acknowledges _pride_, for quiet humility _belies_ unexorcised vanity. (61)
+![Jedi Wisdom Pangram 2](https://github.com/AurekFonts/AurekFonts.github.io/raw/master/Kitisakkullian/Kitisakkullian-example.png?raw=true)
 ### 2. "Judge me by my size do you?" Yoda inquired of Luke Skywalker, his vexed apprentice. (65)
 ![Yoda Pangram 1](https://github.com/AurekFonts/AurekFonts.github.io/blob/master/Pangrams/YodaPangram.png?raw=true)
 ### 3. Jedi Knight: Sword-carrying wizard, quoting flavorless maxims about peace. (62)
