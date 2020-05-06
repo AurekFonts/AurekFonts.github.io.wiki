@@ -13,6 +13,7 @@ These fonts were created for the use of fans and artists. Many of them were crea
 - [Docking Bay 94](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Docking-Bay-94-(Free)) (based on the numerals seen in Mos Eisley Space Port)
 - [Domabesh Console](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Domabesh-Console-(Free)) (based on Domabesh as seen in the City of Jedha)
 - [Geonosian PM](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Geonosian-PM-(Free)) (Geonosian font based on Philip Metschan's original design)
+- [Kitisakkullian](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Kitisakkullian-(Free)) (The first Kitisakkullian font, from the Sacred Jedi Texts in _The Last Jedi_)
 - [Kyber Crystal Display](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Kyber-Crystal-Display-(Free)) (LCD-style font family for Aurebesh and High Galactic)
 - [Mando Alban's Bane](https://github.com/AurekFonts/AurekFonts.github.io/wiki/Mando-Alban's-Bane-(Free)) (Knife-cut Mandalorian font)
 - [OldTongue_Yavin](https://github.com/AurekFonts/AurekFonts.github.io/wiki/OldTongue_Yavin-(Free)) (Old Tongue with extended punctuation)
