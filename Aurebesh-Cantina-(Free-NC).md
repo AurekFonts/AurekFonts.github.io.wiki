@@ -1,1 +1,1 @@
-This page has moved to our [new site](https://AurekFonts.github.io/?font=AurebeshCantina
+This page has moved to our [new site](https://AurekFonts.github.io/?font=AurebeshCantina)
