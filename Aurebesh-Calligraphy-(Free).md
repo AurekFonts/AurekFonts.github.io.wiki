@@ -1,1 +1,1 @@
-This page has moved to our [new site](https://AurekFonts.github.io/?font=AurebeshCalligraphy
+This page has moved to our [new site](https://AurekFonts.github.io/?font=AurebeshCalligraphy)
